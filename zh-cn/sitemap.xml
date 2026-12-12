@@ -2,8 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://HHjoker.github.io/tags/c&#43;&#43;/</loc>
+    <lastmod>2026-12-12T19:20:55+08:00</lastmod>
+  </url><url>
     <loc>https://HHjoker.github.io/categories/</loc>
-    <lastmod>2026-11-11T22:40:13+08:00</lastmod>
+    <lastmod>2026-12-12T19:20:55+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -21,19 +24,16 @@
                 />
   </url><url>
     <loc>https://HHjoker.github.io/post/</loc>
-    <lastmod>2026-11-11T22:40:13+08:00</lastmod>
-  </url><url>
-    <loc>https://HHjoker.github.io/tags/runsift/</loc>
-    <lastmod>2026-11-11T22:40:13+08:00</lastmod>
-  </url><url>
-    <loc>https://HHjoker.github.io/p/runsift-%E5%AE%9E%E6%88%98%E9%AA%8C%E8%AF%81%E5%8E%86%E5%8F%B2%E6%97%A5%E5%BF%97%E8%83%BD%E6%8A%8A%E6%BC%8F%E6%95%B0%E5%AE%9A%E4%BD%8D%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5/</loc>
-    <lastmod>2026-11-11T22:40:13+08:00</lastmod>
+    <lastmod>2026-12-12T19:20:55+08:00</lastmod>
   </url><url>
     <loc>https://HHjoker.github.io/tags/rust/</loc>
-    <lastmod>2026-11-11T22:40:13+08:00</lastmod>
+    <lastmod>2026-12-12T19:20:55+08:00</lastmod>
+  </url><url>
+    <loc>https://HHjoker.github.io/p/rust-practice-01-batch-ownership/</loc>
+    <lastmod>2026-12-12T19:20:55+08:00</lastmod>
   </url><url>
     <loc>https://HHjoker.github.io/tags/</loc>
-    <lastmod>2026-11-11T22:40:13+08:00</lastmod>
+    <lastmod>2026-12-12T19:20:55+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -51,6 +51,15 @@
                 />
   </url><url>
     <loc>https://HHjoker.github.io/categories/%E7%BC%96%E7%A8%8B%E6%8A%80%E6%9C%AF/</loc>
+    <lastmod>2026-12-12T19:20:55+08:00</lastmod>
+  </url><url>
+    <loc>https://HHjoker.github.io/tags/%E6%89%80%E6%9C%89%E6%9D%83/</loc>
+    <lastmod>2026-12-12T19:20:55+08:00</lastmod>
+  </url><url>
+    <loc>https://HHjoker.github.io/tags/runsift/</loc>
+    <lastmod>2026-11-11T22:40:13+08:00</lastmod>
+  </url><url>
+    <loc>https://HHjoker.github.io/p/runsift-%E5%AE%9E%E6%88%98%E9%AA%8C%E8%AF%81%E5%8E%86%E5%8F%B2%E6%97%A5%E5%BF%97%E8%83%BD%E6%8A%8A%E6%BC%8F%E6%95%B0%E5%AE%9A%E4%BD%8D%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5/</loc>
     <lastmod>2026-11-11T22:40:13+08:00</lastmod>
   </url><url>
     <loc>https://HHjoker.github.io/tags/%E6%95%85%E9%9A%9C%E6%8E%92%E6%9F%A5/</loc>
@@ -330,9 +339,6 @@
     <lastmod>2026-06-13T15:10:44+08:00</lastmod>
   </url><url>
     <loc>https://HHjoker.github.io/p/ai-%E6%97%A5%E6%8A%A5-2026-03-06/</loc>
-    <lastmod>2026-06-13T15:10:44+08:00</lastmod>
-  </url><url>
-    <loc>https://HHjoker.github.io/tags/c&#43;&#43;/</loc>
     <lastmod>2026-06-13T15:10:44+08:00</lastmod>
   </url><url>
     <loc>https://HHjoker.github.io/categories/learning-roadmap/</loc>
@@ -734,8 +740,6 @@
     <lastmod>2026-06-13T15:10:44+08:00</lastmod>
   </url><url>
     <loc>https://HHjoker.github.io/tags/%E6%90%9C%E7%B4%A2%E8%BF%87%E6%BB%A4/</loc>
-  </url><url>
-    <loc>https://HHjoker.github.io/tags/%E6%89%80%E6%9C%89%E6%9D%83/</loc>
   </url><url>
     <loc>https://HHjoker.github.io/tags/%E7%89%B9%E5%BE%81/</loc>
   </url><url>
